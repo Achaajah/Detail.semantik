@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background: radial-gradient(circle at center, #1a0033, #050816 70%);
+  color: white;
+}
+.nav-glow {
+  box-shadow: 0 0 40px rgba(80, 120, 255, 0.2);
+}
+.glow-purple {
+  box-shadow: 0 0 25px rgba(168, 85, 247, 0.9);
+}
+
+.glow-blue {
+  box-shadow: 0 0 25px rgba(56, 189, 248, 0.9);
+}
+.trail {
+  position: absolute;
+  left: 50%;
+  width: 6px;
+  height: 100%;
+  transform: translateX(-50%);
+  background: linear-gradient(to bottom, cyan, purple);
+  filter: blur(10px);
+  opacity: 0.7;
+}
